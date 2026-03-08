@@ -32,10 +32,15 @@ A full-stack collaborative issue tracking application — think Jira or Linear, 
 
 ## 📸 Screenshots
 
+> Login Page
 ![Login](screenshots/LoginPage.png)
+> Dashboard
 ![Dashboard](screenshots/Dashboard.png)
+> Projects Page
 ![Projects](screenshots/Project.png)
+> Issues List
 ![IssuesList](screenshots/IssuesList.png)
+> Issues Board
 ![IssuesBoard](screenshots/IssuesBoard.png)
 
 ---
